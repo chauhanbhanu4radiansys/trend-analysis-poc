@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.env
+output/*.json
+*.log
+.DS_Store
+*.tsbuildinfo
+
