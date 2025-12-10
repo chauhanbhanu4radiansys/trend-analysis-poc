@@ -1,0 +1,41 @@
+instagram:
+  recentPostRate: 0.4
+  engagementRate: 0.3
+  reelsRatio: 0.2
+  totalVolumeNormalized: 0.1
+
+youtube:
+  autocompleteSuggestions: 0.35
+  shortsViewVelocity: 0.35
+  uploadFrequency: 0.20
+  musicChartMatch: 0.10
+
+youtube_shorts:
+  autocompleteSuggestions: 0.30
+  shortsViewVelocity: 0.30
+  uploadFrequency: 0.20
+  musicChartMatch: 0.10
+  viralSignal: 0.05
+  commentVelocity: 0.05
+
+youtube_longform:
+  searchVolume: 0.30
+  averageWatchTime: 0.25
+  engagementRate: 0.20
+  educationalKeywordMatch: 0.15
+  uploadFrequency: 0.10
+
+tiktok:
+  shortsViewVelocity: 0.25
+  uploadFrequency: 0.20
+  musicChartMatch: 0.25
+  creativePatternMatch: 0.15
+  hashtagFormatScore: 0.10
+  viralPotential: 0.05
+
+final:
+  instagram: 0.33
+  youtube: 0.5
+  youtube_shorts: 0.22
+  youtube_longform: 0.22
+  tiktok: 0.23

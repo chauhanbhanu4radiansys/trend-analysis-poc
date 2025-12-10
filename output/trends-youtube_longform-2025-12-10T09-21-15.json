@@ -1,0 +1,196 @@
+{
+  "metadata": {
+    "generated_at": "2025-12-10T09:21:15.439Z",
+    "sources_checked": 6,
+    "keywords_extracted": 454,
+    "keywords_validated": 299,
+    "final_hashtags": 20,
+    "top_trends": [
+      "ms",
+      "youtube",
+      "india post",
+      "seagames",
+      "thailand",
+      "it__welcome_to_derry",
+      "dhurandhar",
+      "sea games",
+      "year search 2025",
+      "live nation"
+    ],
+    "platform": "youtube_longform"
+  },
+  "hashtags": [
+    {
+      "hashtag": "#stranger_things",
+      "cluster": "Entertainment",
+      "finalRank": 1,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Popular series with high engagement"
+    },
+    {
+      "hashtag": "#zootopia_2",
+      "cluster": "Entertainment",
+      "finalRank": 2,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Upcoming movie with strong interest"
+    },
+    {
+      "hashtag": "#sylvesterstallone",
+      "cluster": "Entertainment",
+      "finalRank": 3,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Iconic actor with a loyal fanbase"
+    },
+    {
+      "hashtag": "#live",
+      "cluster": "Entertainment",
+      "finalRank": 4,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Versatile for events and performances"
+    },
+    {
+      "hashtag": "#livenation",
+      "cluster": "Entertainment",
+      "finalRank": 5,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Relevant for concert promotions"
+    },
+    {
+      "hashtag": "#nbanews",
+      "cluster": "Sports",
+      "finalRank": 6,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Strong engagement in basketball community"
+    },
+    {
+      "hashtag": "#justin_herbert",
+      "cluster": "Sports",
+      "finalRank": 7,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Popular player with a growing following"
+    },
+    {
+      "hashtag": "#philip_rivers",
+      "cluster": "Sports",
+      "finalRank": 8,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Retired player with historical significance"
+    },
+    {
+      "hashtag": "#nick_fuentes",
+      "cluster": "Sports",
+      "finalRank": 9,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Emerging figure in sports commentary"
+    },
+    {
+      "hashtag": "#games",
+      "cluster": "Sports",
+      "finalRank": 10,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Broad appeal for various sports events"
+    },
+    {
+      "hashtag": "#chatgpt",
+      "cluster": "Technology",
+      "finalRank": 11,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "High relevance in AI discussions"
+    },
+    {
+      "hashtag": "#yearsearch2025",
+      "cluster": "Technology",
+      "finalRank": 12,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Trending topic for future predictions"
+    },
+    {
+      "hashtag": "#yearsearch",
+      "cluster": "Technology",
+      "finalRank": 13,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Related to yearly trends and insights"
+    },
+    {
+      "hashtag": "#specialsearch",
+      "cluster": "Technology",
+      "finalRank": 14,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Useful for specific inquiries"
+    },
+    {
+      "hashtag": "#search",
+      "cluster": "Technology",
+      "finalRank": 15,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "General tech-related discussions"
+    },
+    {
+      "hashtag": "#uidaiaadhaar",
+      "cluster": "Social Issues",
+      "finalRank": 16,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Important for discussions on identity verification"
+    },
+    {
+      "hashtag": "#uidai",
+      "cluster": "Social Issues",
+      "finalRank": 17,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Central to the Aadhaar debate"
+    },
+    {
+      "hashtag": "#aadhaar",
+      "cluster": "Social Issues",
+      "finalRank": 18,
+      "instagramReady": true,
+      "competitionEstimate": "low",
+      "reason": "Key topic in privacy and identity discussions"
+    }
+  ],
+  "clusters": {
+    "entertainment": [
+      "#stranger_things",
+      "#zootopia_2",
+      "#sylvesterstallone",
+      "#live",
+      "#livenation"
+    ],
+    "sports": [
+      "#nbanews",
+      "#justin_herbert",
+      "#philip_rivers",
+      "#nick_fuentes",
+      "#games"
+    ],
+    "technology": [
+      "#chatgpt",
+      "#yearsearch2025",
+      "#yearsearch",
+      "#specialsearch",
+      "#search"
+    ],
+    "socialissues": [
+      "#uidaiaadhaar",
+      "#uidai",
+      "#aadhaar"
+    ]
+  }
+}

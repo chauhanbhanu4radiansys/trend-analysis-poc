@@ -1,0 +1,50 @@
+googleTrends:
+  countries:
+    - IN
+    - US
+    - UK
+    - SG
+    - AU
+  rssEndpoint: "https://trends.google.com/trending/rss"
+
+googleNews:
+  categories:
+    - "Top Stories"
+    - "World"
+    - "India"
+    - "Entertainment"
+    - "Technology"
+    - "Business"
+  rssEndpoint: "https://news.google.com/rss"
+
+reddit:
+  subreddits:
+    - "all"
+    - "popular"
+    - "news"
+    - "india"
+    - "videos"
+    - "trendingsubreddits"
+    - "anime_titties"
+    - "entertainment"
+    - "movies"
+    - "television"
+    - "boxoffice"
+    - "stocks"
+
+wikipedia:
+  endpoint: "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia/all-access"
+
+nitter:
+  url: "https://nitter.net/trending"
+
+bonusSources:
+  nytimes: "https://rss.nytimes.com/services/xml/rss/nyt/HomePage.xml"
+  bbc: "http://feeds.bbci.co.uk/news/rss.xml"
+  techcrunch: "https://techcrunch.com/feed/"
+  variety: "https://variety.com/feed/"
+  hollywoodreporter: "https://www.hollywoodreporter.com/feed/"
+  deadline: "https://deadline.com/feed/"
+  # reuters: "https://www.reuters.com/rssFeed/businessNews" # Requires authentication
+  verge: "https://www.theverge.com/rss/index.xml"
+  arstechnica: "https://feeds.arstechnica.com/arstechnica/index"
